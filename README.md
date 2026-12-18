@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yo, I'm MiguelWebbTech 💡
 
-<!--
-**MiguelWebbTech/MiguelWebbTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer who is never far from gaming
 
-Here are some ideas to get you started:
+Backend engineer • Python & pandas • conversational Greek • comics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** JavaScript & Node.js, Rust & WebAssembly, Kotlin, Go & Docker, Zig, PHP
+
+**A few things about me:** Full-stack engineer · Java.
+
+**Away from the keyboard:** Enjoys calligraphy. A firm believer in good documentation.
+
+**Curious about:** APIs and self-hosting
